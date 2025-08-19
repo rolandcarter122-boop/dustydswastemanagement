@@ -1,0 +1,48 @@
+  <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How do you ensure privacy during a sensitive cleanout like a hoarding situation?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our team is trained in discretion. We arrive in unmarked vehicles upon request, and our drivers are professional and non-intrusive. We coordinate with you or your designated contact to ensure the process is handled with the utmost respect and privacy.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> For a warehouse cleanout, can we mix different types of materials?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Generally, you can mix materials like old inventory, wood pallets, and metal racking. However, hazardous materials, electronics (e-waste), and tires are strictly prohibited. Please discuss the specific materials you'll be disposing of with us beforehand.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> How do I decide if a monthly or one-time rental is right for my business?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Consider your waste generation. If you consistently have a high volume of waste each week, a monthly service is likely more cost-effective. If your needs are project-based and infrequent, a one-time roll off rental is the better choice. We can analyze your needs with you.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What are the logistical requirements for placing a 40-yard dumpster at a commercial site?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">You will need a flat, stable surface (like pavement or compacted gravel) and at least 60 feet of straight-line clearance for our truck to back in. We also need about 14-16 feet of vertical clearance, free of wires or overhangs.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How quickly can you respond to an emergency rental request?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We maintain a fleet of rolloff dumpsters for rent specifically for urgent needs. In most cases, we can provide same day dumpster rental service, ensuring you get the support you need when you need it most.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
